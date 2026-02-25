@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+
+# Flask instance folder
+instance/
+
+# Environment variables / secrets
+.env
+
+# SQLite databases
+*.sqlite3
+*.db
+
+# IDE/editor files (optional but common)
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Node / frontend stuff (if you have JS/CSS tooling later)
+node_modules/
+dist/
